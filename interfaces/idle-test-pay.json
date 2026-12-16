@@ -1,0 +1,101 @@
+{
+  "parent": "app_vposm.json",
+  "name": "vposm",
+  "assets": "vposm",
+  "views": {
+    "view__page_prod_select_with_cancel": {
+      "views": [
+        {
+          "id": "id__title",
+          "type": "text",
+          "text": "Please Select Something",
+          "gravity": "center",
+          "center_horizontal": true,
+          "align_parent_top": true,
+          "margin_top": 7,
+          "size": "@dimens/title_text_size",
+          "color": "@text_color",
+          "width": "match_parent",
+          "margin_start": 80,
+          "margin_end": 80
+        },
+        {
+          "type": "lottie",
+          "width": "match_parent",
+          "center_horizontal": true,
+          "url": "@assets/select_product_full.json",
+          "name": "select_product_full",
+          "repeats": 9999999999
+        },
+        {
+          "id": "id__cancel",
+          "type": "image",
+          "align_parent_start": true,
+          "align_parent_bottom": true,
+          "margin": 26,
+          "src": "@assets/x_red.png",
+          "width": "@dimens/icon_size",
+          "click": "run(module:vposm, command:pressed_cancel)"
+        }
+      ]
+    },
+    "id__page_default_idle": {
+      "views": [
+        {
+          "id": "id__payment_types",
+          "type": "include",
+          "width": "match_parent",
+          "center_in_parent": true,
+          "view": "view__payment_types"
+        },
+        {
+          "id": "id__title",
+          "type": "text",
+          "text": "Pay with something (default_idle)",
+          "auto_max_lines": true,
+          "style": "styles:style__title_text",
+          "margin_start": 50,
+          "margin_end": 50
+        },
+        {
+          "id": "id__transaction_info_container",
+          "type": "relative_layout",
+          "width": "match_parent",
+          "height": "@dimens/always_idle_info_height",
+          "center_horizontal": true,
+          "align_parent_bottom": true,
+          "background": "#0A0A0A",
+          "views": [
+            
+          ]
+        }
+      ]
+    },
+    "id__page_default_idle_pay": {
+      "views": [
+        {
+          "id": "id__payment_methods",
+          "type": "include",
+          "width": "match_parent",
+          "view": "view__payment_methods",
+          "center_in_parent": true
+        },
+        {
+          "id": "id__title",
+          "type": "text",
+          "text": "Pay with something",
+          "auto_max_lines": true,
+          "margin_start": 50,
+          "margin_end": 50,
+          "gravity": "center",
+          "center_horizontal": true,
+          "align_parent_top": true,
+          "margin_top": 7,
+          "size": "@dimens/title_text_size",
+          "color": "@text_color",
+          "width": "match_parent"
+        }
+      ]
+    }
+  }
+}
