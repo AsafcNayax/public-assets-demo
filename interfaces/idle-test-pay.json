@@ -39,6 +39,26 @@
         }
       ]
     },
+    "id__page_default_pay": {
+      "views": [
+        {
+          "id": "id__payment_methods",
+          "type": "include",
+          "width": "match_parent",
+          "view": "view__payment_methods",
+          "center_in_parent": true
+        },
+        {
+          "id": "id__title",
+          "type": "text",
+          "text": "Pay with something (default_pay)",
+          "auto_max_lines": true,
+          "style": "styles:style__title_text",
+          "margin_start": 50,
+          "margin_end": 50
+        }
+      ]
+    },
     "id__page_default_idle": {
       "views": [
         {
